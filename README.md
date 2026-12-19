@@ -10,6 +10,12 @@ Jogo de exemplo da oficina: uma **sinuca roguelike em Godot**, com efeitos espec
 
 > **Você é o Player 1** (ideia, gosto, decisão) e **a IA é o Player 2** (código, rascunho, velocidade). Modo co-op: você dirige, a IA executa.
 
+<p align="center">
+  <a href="https://github.com/GamedevPhb/meetup-porto-indie/raw/main/slides/workshop-jogos-com-ia.pdf">
+    <img src="https://img.shields.io/badge/Baixar%20os%20slides-PDF-1e6fff?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Baixar os slides (PDF)">
+  </a>
+</p>
+
 ---
 
 ## Começo rápido
@@ -46,6 +52,7 @@ Travou em qualquer ponto? Use [`03-quando-der-erro.md`](prompts/03-quando-der-er
 | Arquivo | Para que serve |
 |---|---|
 | [`guia-do-aluno/GUIA.md`](guia-do-aluno/GUIA.md) | **Comece aqui.** A oficina passo a passo. |
+| [`slides/workshop-jogos-com-ia.pdf`](slides/workshop-jogos-com-ia.pdf) | Os slides apresentados na oficina. |
 | [`prompts/00-regras-de-ouro.md`](prompts/00-regras-de-ouro.md) | Cole no começo de toda conversa com a IA. |
 | [`prompts/01-gdd.md`](prompts/01-gdd.md) | Missão 1: da ideia ao GDD. |
 | [`prompts/02-sprints.md`](prompts/02-sprints.md) | Missão 2: do GDD ao jogo, sprint a sprint. |
